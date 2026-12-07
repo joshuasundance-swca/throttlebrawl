@@ -57,7 +57,7 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.2",
-    "@secretlint/core": "13.1.0",
+    "@secretlint/core": "14.1.0",
     "@secretlint/secretlint-rule-preset-recommend": "13.1.0",
     "@types/node": "22.20.7",
     "@types/three": "0.187.0",
